@@ -1,5 +1,6 @@
 # Öffentlichkeitsarbeit der Uni Göttingen
 Treffen am 10. August 2016 in der SUB (gr. KoZi)
+
 Teilnehmende: Richter, Lange, Bargheer, Beucke, Windisch
 # Ergebnisse:
 ## Startseite
