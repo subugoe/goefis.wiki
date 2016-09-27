@@ -84,9 +84,7 @@
     </tr>
   </tbody>
 </table>
-<p>Siehe dazu auch <span>Jira: </span>
-  <a class="external-link" href="https://pm.sub.uni-goettingen.de/browse/GOEFIS-62" rel="nofollow">GOEFIS-62</a>
-</p>
+
 <h1>Wokflow Dateneingabe/Datenvalidierung</h1>
 <h2 class="p1">Dateneingabe Autor:</h2>
 <ul>
@@ -162,8 +160,6 @@
     </tr>
   </tbody>
 </table>
-<p>Siehe dazu auch <span>Jira: </span>
-  <a class="external-link" href="https://pm.sub.uni-goettingen.de/browse/GOEFIS-98" rel="nofollow">GOEFIS-98</a>
-</p>
+
 <p> </p>
 <p class="p1"> </p>
