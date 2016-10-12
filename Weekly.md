@@ -15,4 +15,5 @@
 ## Projectmanagement
 ### DONE
 ### NEXT
+* merge pull request - HOW? (so I know how, but I have some further questions)
 
