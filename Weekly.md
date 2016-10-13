@@ -2,15 +2,26 @@
 
 ## Frontend
 ### DONE
+* UI search result page (more or less done)
+
 ### NEXT
+* clean up publication page (a single record)
 
 ## Backend
 ### DONE
+* new docker for Nils and Daniel
+* 
+
 ### NEXT
+* LDAP configuration
+* layer setting
 
 ## Data
 ### DONE
+* publications.yml is done (WoS)
+
 ### NEXT
+* FACTScience Data
 
 ## Projectmanagement
 ### DONE
