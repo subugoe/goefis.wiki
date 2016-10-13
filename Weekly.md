@@ -32,5 +32,5 @@
 * description of user scenarios
 * GitHub (migrate issues and wiki content)
 * collect further data for cluster and special D stuff
-
+* "review" meeting in 2 weeks
 
