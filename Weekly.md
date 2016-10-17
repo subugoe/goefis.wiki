@@ -1,3 +1,39 @@
+# 17. October 2016
+
+## Frontend
+### DONE
+* 
+
+### NEXT
+* 
+
+## Backend
+### DONE
+* 
+
+### NEXT
+* 
+
+## Data
+### DONE
+* 
+
+### NEXT
+* FACTScience Data
+
+## Projectmanagement
+### DONE
+* 
+
+### NEXT
+* description of user scenarios
+* GitHub (migrate issues and wiki content)
+* collect further data for cluster 
+* "review" meeting in 2 weeks
+
+
+***
+***
 # 13. October 2016
 
 ## Frontend
@@ -22,6 +58,7 @@
 
 ### NEXT
 * FACTScience Data
+* meeting with CO and UMG - data model
 
 ## Projectmanagement
 ### DONE
