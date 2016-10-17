@@ -20,6 +20,7 @@
 
 ### NEXT
 * FACTScience Data
+* meeting with CO and UMG - data model
 
 ## Projectmanagement
 ### DONE
@@ -58,7 +59,7 @@
 
 ### NEXT
 * FACTScience Data
-* meeting with CO and UMG - data model
+
 
 ## Projectmanagement
 ### DONE
