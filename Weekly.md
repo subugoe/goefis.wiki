@@ -31,6 +31,7 @@
 * GitHub (migrate issues and wiki content)
 * collect further data for cluster 
 * "review" meeting in 2 weeks
+* LibreCat meeting in Göttingen (when?)
 
 
 ***
