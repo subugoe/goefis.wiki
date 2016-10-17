@@ -1,18 +1,20 @@
 # 17. October 2016
 
 ## Frontend
-### DONE
-* 
+### DONE/IN WORK
+* single publication view
 
 ### NEXT
 * 
 
 ## Backend
-### DONE
-* 
+### DONE/IN WORK
+* LDAP doesn't work with the layer by now
 
 ### NEXT
-* 
+* layer 
+* debugger 
+* CI
 
 ## Data
 ### DONE
@@ -21,6 +23,7 @@
 ### NEXT
 * FACTScience Data
 * meeting with CO and UMG - data model
+* working with departments
 
 ## Projectmanagement
 ### DONE
