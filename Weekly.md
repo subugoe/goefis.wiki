@@ -1,3 +1,36 @@
+# 26. October 2016
+
+## Frontend
+### DONE/IN WORK
+* 
+
+### NEXT
+* 
+
+## Backend
+### DONE/IN WORK
+* 
+
+### NEXT
+* 
+
+## Data
+### DONE/IN WORK
+* 
+
+### NEXT
+* 
+
+## Projectmanagement
+### DONE/IN WORK
+* visit ORCID-DE workshop
+
+### NEXT
+* concept for ORCID implementation
+
+
+***
+***
 # 17. October 2016
 
 ## Frontend
