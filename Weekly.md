@@ -2,10 +2,11 @@
 
 ## Frontend
 ### DONE/IN WORK
-* 
+* testing, ...
+
 
 ### NEXT
-* 
+* start with layer approach from zero
 
 ## Backend
 ### DONE/IN WORK
@@ -16,7 +17,9 @@
 
 ## Data
 ### DONE/IN WORK
-* 
+* new versions of data files
+* look for GoeScholar OAI-PMH
+* ORCID in WoS
 
 ### NEXT
 * 
