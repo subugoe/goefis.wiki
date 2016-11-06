@@ -23,7 +23,7 @@
 
 ## Projectmanagement
 ### DONE/IN WORK
-* 
+* publication lists for cluster "life sciences"
 
 ### NEXT
 * 
