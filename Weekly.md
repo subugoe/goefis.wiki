@@ -16,7 +16,7 @@
 
 ## Data
 ### DONE/IN WORK
-* 
+* ORCIDs and author names
 
 ### NEXT
 * 
