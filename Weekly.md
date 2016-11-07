@@ -9,14 +9,17 @@
 
 ## Backend
 ### DONE/IN WORK
-* 
+* debugger for the system 
+ * start with documentation
 
 ### NEXT
-* 
+* debugger
+* documentation of functions (functions list, ...)
 
 ## Data
 ### DONE/IN WORK
 * ORCIDs and author names
+* list of document types (folder in W:)
 
 ### NEXT
 * 
