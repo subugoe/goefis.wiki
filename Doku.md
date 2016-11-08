@@ -85,25 +85,7 @@
   </tbody>
 </table>
 
-<h1>Wokflow Dateneingabe/Datenvalidierung</h1>
-<h2 class="p1">Dateneingabe Autor:</h2>
-<ul>
-  <li class="p1">
-    <strong>Nutzer</strong> loggt sich mit seiner Uni-Kennung in das System ein </li>
-  <li class="p1">Er kann neue Publikationen hinzufügen</li>
-  <li class="p1">Sie sind entweder mit dem Status "public" (für jeden sichtbar) oder mit dem Status "private" (nur für den Autor im Backend sichtbar) markiert.</li>
-</ul>
-<h2 class="p1">Automatischer Datenimport:</h2>
-<ul>
-  <li class="p1">
-    <strong>Redaktionsteam</strong> (super_admin) loggt sich in das System ein und gibt neuen Publikationen, die aus externen Datenbanken bereitgestellt werden, eine Zuordnung der Personen und Einrichtungen (der Status wird auf private gesetzt)</li>
-  <li class="p1">
-    <strong>Nutzer</strong> loggt sich mit seiner Uni-Kennung in das System ein </li>
-  <li class="p1">Er bekommt eine Liste mit seinen Publikationen. </li>
-  <li class="p1">Sie sind entweder mit dem Status "public" (für jeden sichtbar), mit dem Status "private" (nur für den Autor im Backend sichtbar) markiert.</li>
-  <li class="p1">Neue Publikationen (vom Redaktionsteam bearbeitet sind mit dem Status "private" versehen)</li>
-  <li class="p1">Der Nutzer kann die Publikationen zurückziehen (Status return). Ein Löschen sollte aus Gründen der persistens nicht möglich sein.</li>
-</ul>
+
 <h1 class="p1">Status in LibreCat</h1>
 <p>Die <strong>fett</strong> dargestellten Status sind in unserem System notwendig.</p>
 <table>
