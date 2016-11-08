@@ -1,4 +1,21 @@
-# Case 1
-
+# Nutzer im FE (Suche nach Autoren)
 * Nutzer geht auf GRO und sucht nach seinem Namen
+* Es gibt eine Trefferliste mit Publikationen (nach der normalen Suche) und eine Möglichkeit nur nach Namen zu suchen
 * Ziel: er findet eine Seite mit Informationen über sich und seinen Publikationen
+
+# Nutzer im FE (Publikationsliste erstellen)
+* Nutzer geht auf die Seite und markiert Publikationen
+
+# Wokflow Dateneingabe/Datenvalidierung
+## Dateneingabe Autor:
+* Nutzer loggt sich mit seiner Uni-Kennung in das System ein 
+* Er kann neue Publikationen hinzufügen
+* Sie sind entweder mit dem Status "public" (für jeden sichtbar) oder mit dem Status "private" (nur für den Autor im Backend sichtbar) markiert.
+
+## Automatischer Datenimport:
+* Redaktionsteam (super_admin) loggt sich in das System ein und gibt neuen Publikationen, die aus externen Datenbanken bereitgestellt werden, eine Zuordnung der Personen und Einrichtungen (der Status wird auf private gesetzt)
+* Nutzer loggt sich mit seiner Uni-Kennung in das System ein 
+* Er bekommt eine Liste mit seinen Publikationen. 
+* Sie sind entweder mit dem Status "public" (für jeden sichtbar), mit dem Status "private" (nur für den Autor im Backend sichtbar) markiert.
+* Neue Publikationen (vom Redaktionsteam bearbeitet sind mit dem Status "private" versehen)
+* Der Nutzer kann die Publikationen zurückziehen (Status return). Ein Löschen sollte aus Gründen der persistens nicht möglich sein.
