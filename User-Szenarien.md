@@ -15,6 +15,10 @@
 # Nutzer im FE (Anzeige nach Gruppen)
 * Nutzer wollen die Publikation einer Gruppe ansehen können (Fakultät, Arbeitsgruppe, ...)
 
+# Nutzer im FE (Filtern des Publikationsliste)
+* Nutzer möchten die Publikationsliste nach Zitationen in WoS filtern können
+* 
+
 # Wokflow Dateneingabe/Datenvalidierung
 ## Dateneingabe Autor:
 * Nutzer loggt sich mit seiner Uni-Kennung in das System ein 
@@ -31,3 +35,6 @@
 
 # offene Fragen
 * soll die Publikationsliste der einzelnen Autoren unbegrenzt lang sein? https://pub.uni-bielefeld.de/person/86212
+
+# Ideen
+* Altmetrics Donut einfügen (in der Liste oder nur in der Detailansicht)
