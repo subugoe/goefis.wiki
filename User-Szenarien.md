@@ -12,6 +12,9 @@
 * auf ihrer persönlichen Seite sollen alle relevanten Informationen zu finden sein
 * die zehn wichtigsten Publikationen (auch in den Anträgen genannt) sollen wirksam präsentiert werden
 
+# Nutzer im FE (Anzeige nach Gruppen)
+* Nutzer wollen die Publikation einer Gruppe ansehen können (Fakultät, Arbeitsgruppe, ...)
+
 # Wokflow Dateneingabe/Datenvalidierung
 ## Dateneingabe Autor:
 * Nutzer loggt sich mit seiner Uni-Kennung in das System ein 
