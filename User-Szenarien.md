@@ -7,6 +7,11 @@
 * Nutzer geht auf die Seite und markiert Publikationen
 * Die markierten Publikationen können im Anschluss in verschiedene Formate exportiert werden
 
+# Nutzer (PI) Seite
+* die PIs wollen eine sprechende URL mit ihrem Namen, um sie im Antrag nennen zu können
+* auf ihrer persönlichen Seite sollen alle relevanten Informationen zu finden sein
+* die zehn wichtigsten Publikationen (auch in den Anträgen genannt) sollen wirksam präsentiert werden
+
 # Wokflow Dateneingabe/Datenvalidierung
 ## Dateneingabe Autor:
 * Nutzer loggt sich mit seiner Uni-Kennung in das System ein 
