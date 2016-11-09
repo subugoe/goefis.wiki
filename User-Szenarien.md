@@ -25,3 +25,6 @@
 * Sie sind entweder mit dem Status "public" (für jeden sichtbar), mit dem Status "private" (nur für den Autor im Backend sichtbar) markiert.
 * Neue Publikationen (vom Redaktionsteam bearbeitet sind mit dem Status "private" versehen)
 * Der Nutzer kann die Publikationen zurückziehen (Status return). Ein Löschen sollte aus Gründen der Persistens nicht möglich sein.
+
+# offene Fragen
+* soll die Publikationsliste der einzelnen Autoren unbegrenzt lang sein? https://pub.uni-bielefeld.de/person/86212
