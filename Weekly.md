@@ -2,10 +2,12 @@
 
 ## Frontend
 ### DONE/IN WORK
-* 
+* marked function
+* meeting (Margo, Nils, Daniel) with user szenarios
+
 
 ### NEXT
-* 
+* list of marked items
 
 ## Backend
 ### DONE/IN WORK
@@ -17,6 +19,11 @@
 ## Data
 ### DONE/IN WORK
 * receive FACTScience data (2015)
+ * matching FECTScience and LibreCat
+* start with data model to match in LibreCat and FACTScience
+ * document types
+ * attributes
+
 
 ### NEXT
 * 
@@ -25,6 +32,7 @@
 ### DONE/IN WORK
 * publication lists for cluster "life sciences"
 * tidy up projects in GitHub
+* project proposal for next year
 
 ### NEXT
 * 
