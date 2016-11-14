@@ -11,28 +11,32 @@
 
 ## Backend
 ### DONE/IN WORK
-* 
+* debugging stuff
+* http://141.5.101.219/
 
 ### NEXT
-* 
+* LDAP loggin
 
 ## Data
 ### DONE/IN WORK
 * receive FACTScience data (2015)
- * matching FECTScience and LibreCat
+ * matching FACTScience and LibreCat
+* tests with GoeScholar OAI-PMH
 * start with data model to match in LibreCat and FACTScience
  * document types
  * attributes
 
 
 ### NEXT
-* 
+* LibreCat schema to use the new data model 
 
 ## Projectmanagement
 ### DONE/IN WORK
 * publication lists for cluster "life sciences"
 * tidy up projects in GitHub
 * project proposal for next year
+* QLeo contact for API
+* privacy law person (UMG and UNI)
 
 ### NEXT
 * 
