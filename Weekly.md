@@ -24,6 +24,7 @@
 ## Projectmanagement
 ### DONE/IN WORK
 * publication lists for cluster "life sciences"
+* tidy up projects in GitHub
 
 ### NEXT
 * 
