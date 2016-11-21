@@ -2,14 +2,16 @@
 
 ## Frontend
 ### DONE/IN WORK
-* 
+* business as usual 
 
 ### NEXT
 * 
 
 ## Backend
 ### DONE/IN WORK
-* 
+* updated OS
+* LDAP
+* settings layer
 
 ### NEXT
 * 
@@ -17,16 +19,20 @@
 ## Data
 ### DONE/IN WORK
 * asked for GVK-PLUS API (mail to Jakob Voss)
+* FACTScience mapping  (https://github.com/subugoe/goefis/wiki/FACTScience-mappings)
 
 ### NEXT
-*  
+* Ask for export without wrong characters
+* compare FACTScience export with LibreCat
+* mapping PICA to LibreCat
+* look for personal ID
 
 ## Projectmanagement
 ### DONE/IN WORK
 * 
 
 ### NEXT
-* 
+* Meeting for data at 1. or 2. December
 
 
 ***
