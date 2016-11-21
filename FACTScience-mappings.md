@@ -1,3 +1,5 @@
+# Document type mappings
+
 | FactScience | LibreCat |
 |-------------|----------|
 | 'Aufsatz' | 'review' |
