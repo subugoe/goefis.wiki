@@ -1,3 +1,37 @@
+# 28. November 2016
+
+## Frontend
+### DONE/IN WORK
+* 
+
+### NEXT
+* 
+
+## Backend
+### DONE/IN WORK
+* 
+
+### NEXT
+* 
+
+## Data
+### DONE/IN WORK
+* 
+
+### NEXT
+* 
+
+## Projectmanagement
+### DONE/IN WORK
+* Jour Fixe with Horstmann/Heuer
+
+### NEXT
+* Meeting for data at 2nd December
+* Meeting with Richter (Ö-Uni)
+
+
+***
+***
 # 21. November 2016
 
 ## Frontend
