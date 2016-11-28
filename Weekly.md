@@ -2,7 +2,7 @@
 
 ## Frontend
 ### DONE/IN WORK
-* 
+* marked functionality
 
 ### NEXT
 * 
