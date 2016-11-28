@@ -9,10 +9,12 @@
 
 ## Backend
 ### DONE/IN WORK
-* 
+* documentation
+* docker for LibreCat run
+* LDAP work in progress
 
 ### NEXT
-* 
+* LDAP 
 
 ## Data
 ### DONE/IN WORK
