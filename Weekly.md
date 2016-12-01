@@ -1,3 +1,37 @@
+# 5. Dezember 2016
+
+## Frontend
+### DONE/IN WORK
+*  
+
+### NEXT
+* 
+
+## Backend
+### DONE/IN WORK
+*  
+
+### NEXT
+*  
+
+## Data
+### DONE/IN WORK
+* 
+
+### NEXT
+* 
+
+## Projectmanagement
+### DONE/IN WORK
+*  
+
+### NEXT
+* Retrospective at 20. December 
+* Review at 9. January 
+
+
+***
+***
 # 28. November 2016
 
 ## Frontend
