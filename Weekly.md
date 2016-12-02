@@ -23,7 +23,9 @@
 
 ## Projectmanagement
 ### DONE/IN WORK
-*  
+* Planning the workshop
+ * 24.1. 12am - 5 pm and 25.1. 9am - ??
+ * Agenda?
 
 ### NEXT
 * Retrospective at 20. December 
