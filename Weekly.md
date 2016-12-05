@@ -22,6 +22,7 @@
 ### NEXT
 * add few fields to user schema 
 * data import (from PIs)
+* ingest meeting (Péter, Najko, Christian, Daniel)
 
 ## Projectmanagement
 ### DONE/IN WORK
