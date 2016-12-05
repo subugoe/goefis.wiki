@@ -16,16 +16,20 @@
 
 ## Data
 ### DONE/IN WORK
-* 
+* meeting on Friday (configure the new data model)
 
 ### NEXT
-* 
+* add few fields to user schema 
 
 ## Projectmanagement
 ### DONE/IN WORK
 * Planning the workshop
  * 24.1. 12am - 5 pm and 25.1. 9am - ??
  * Agenda?
+  * layer --> core
+  * conf tool for adding fields
+  * real templating system (API for FE)
+
 
 ### NEXT
 * Retrospective at 20. December 
