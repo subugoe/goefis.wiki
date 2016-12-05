@@ -16,10 +16,12 @@
 
 ## Data
 ### DONE/IN WORK
-* meeting on Friday (configure the new data model)
+* meeting on Friday (Saskia, Péter, Christian und Daniel) (configure the new data model)
+* publications lists for PIs (Najko)
 
 ### NEXT
 * add few fields to user schema 
+* data import (from PIs)
 
 ## Projectmanagement
 ### DONE/IN WORK
