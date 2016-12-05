@@ -2,7 +2,7 @@
 
 ## Frontend
 ### DONE/IN WORK
-*  
+* JS embed function (what will be the best/right way?) 
 
 ### NEXT
 * 
