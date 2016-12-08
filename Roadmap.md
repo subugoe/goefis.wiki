@@ -13,6 +13,12 @@ nice-to-have
 * Die Oberfläche (BE und FE) ist an die Anforderungen angepasst.
 * Die PI's können sich per LDAP in das System einloggen und ihre Publikationen validieren.
 
+Die Datengrundlage steht ab dem 1. März 2017 den maßgeblich beteiligten Wissenschaftlerinnen und Wissenschaftlern zur Ergänzung und Freigabe über den Service Göttingen Research Online (GRO) zur Verfügung. Berichtigungen erfolgen personenbezogen und webbasiert. Stichtag zur Validierung ist der 15. März 2017. Mit Freigabe der Nachweise lassen sich Auswahllisten für die Anträge erstellen und als Liste in einem einheitlichen Zitierstil automatisch exportieren.
+
+## Version 1.1 (System für Gutachter) - Ende März
+Ab dem 3. April 2017 sind die Personenseiten über Göttingen Research Online (GRO) frei im Web einsehbar.
+
+
 ## Version 1.5 (System für Schulungen) - t.b.a.
 * Es sind alle Verbindungen der Autorinnen und Autoren hergestellt
 * Alle Anforderungen seitens FACTScience sind umgesetzt (LOM)
