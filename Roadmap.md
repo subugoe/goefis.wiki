@@ -1,6 +1,6 @@
 # Versionen
 
-## Version 0.9 (Interne Nutzung)
+## Version 0.9 (Interne Nutzung) - M3 - Ende Januar 2017
 must-have
 * Die Oberfläche (BE und FE) ist weitestgehend an die Anforderungen angepasst.
 * Die Daten (WoS) sind in dem System integriert
@@ -9,15 +9,15 @@ must-have
 nice-to-have
 * Das Datenmodell ist an das FACTScience Datenmodell angepasst
 
-## Version 1.0 (System für PI's)
+## Version 1.0 (System für PI's) - Ende Februar
 * Die Oberfläche (BE und FE) ist an die Anforderungen angepasst.
 * Die PI's können sich per LDAP in das System einloggen und ihre Publikationen validieren.
 
-## Version 1.5 (System für Schulungen)
+## Version 1.5 (System für Schulungen) - t.b.a.
 * Es sind alle Verbindungen der Autorinnen und Autoren hergestellt
 * Alle Anforderungen seitens FACTScience sind umgesetzt (LOM)
 
-## Version 1.8 (Erste Testnutzer am operativen System)
+## Version 1.8 (Erste Testnutzer am operativen System) - t.b.a.
 * Erste "Testnutzer" testen das System vollständig
 
 ## Version 2.0 (System ersetzt Dateneingabe in FACTScience)
