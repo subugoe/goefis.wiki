@@ -1,10 +1,13 @@
 # Versionen
 
 ## Version 0.9 (Interne Nutzung)
+must-have
 * Die Oberfläche (BE und FE) ist weitestgehend an die Anforderungen angepasst.
-* Das Datenmodell ist an das FACTScience Datenmodell angepasst
 * Die Daten (WoS) sind in dem System integriert
 * Die Publikationslisten der PI's sind integriert und durch SUB-KollegInnen validiert
+
+nice-to-have
+* Das Datenmodell ist an das FACTScience Datenmodell angepasst
 
 ## Version 1.0 (System für PI's)
 * Die Oberfläche (BE und FE) ist an die Anforderungen angepasst.
