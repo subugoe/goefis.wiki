@@ -5,14 +5,15 @@
 * 
 
 ### NEXT
-* 
+* show the new user fields
 
 ## Backend
 ### DONE/IN WORK
-*  
+*  looking for tool for working with YAML (testing/validation) 
 
 ### NEXT
-*  
+* tool for checking the layer stuff (testing/validation) 
+* 
 
 ## Data
 ### DONE/IN WORK
@@ -25,6 +26,8 @@
 ### DONE/IN WORK
 * Planning the workshop
  * 24.1. 12am - 5 pm and 25.1. 9am 
+ * tool for testing and validation
+* talk about risk register 
 
 
 ### NEXT
