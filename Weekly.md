@@ -2,7 +2,7 @@
 
 ## Frontend
 ### DONE/IN WORK
-* JS embed function (what will be the best/right way?) 
+* 
 
 ### NEXT
 * 
@@ -16,26 +16,20 @@
 
 ## Data
 ### DONE/IN WORK
-* meeting on Friday (Saskia, Péter, Christian und Daniel) (configure the new data model)
-* publications lists for PIs (Najko)
+* add few fields to user schema
 
 ### NEXT
-* add few fields to user schema 
-* data import (from PIs)
 * ingest meeting (Péter, Najko, Christian, Daniel)
 
 ## Projectmanagement
 ### DONE/IN WORK
 * Planning the workshop
- * 24.1. 12am - 5 pm and 25.1. 9am - ??
- * Agenda?
-  * layer --> core
-  * conf tool for adding fields
-  * real templating system (API for FE)
+ * 24.1. 12am - 5 pm and 25.1. 9am 
 
 
 ### NEXT
-* Retrospective at 20. December 
+* Next steps - Informationsdaten/Kooperation UB Bielefeld-SUB Goe at 19. December
+* Retrospective at 19. December 
 * Review at 9. January 
 
 ***
