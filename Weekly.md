@@ -1,3 +1,46 @@
+# 12. Dezember 2016
+
+## Frontend
+### DONE/IN WORK
+* JS embed function (what will be the best/right way?) 
+
+### NEXT
+* 
+
+## Backend
+### DONE/IN WORK
+*  
+
+### NEXT
+*  
+
+## Data
+### DONE/IN WORK
+* meeting on Friday (Saskia, Péter, Christian und Daniel) (configure the new data model)
+* publications lists for PIs (Najko)
+
+### NEXT
+* add few fields to user schema 
+* data import (from PIs)
+* ingest meeting (Péter, Najko, Christian, Daniel)
+
+## Projectmanagement
+### DONE/IN WORK
+* Planning the workshop
+ * 24.1. 12am - 5 pm and 25.1. 9am - ??
+ * Agenda?
+  * layer --> core
+  * conf tool for adding fields
+  * real templating system (API for FE)
+
+
+### NEXT
+* Retrospective at 20. December 
+* Review at 9. January 
+
+***
+***
+
 # 5. Dezember 2016
 
 ## Frontend
