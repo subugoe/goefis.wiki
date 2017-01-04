@@ -1,4 +1,4 @@
-# Version 0.8 (Interne Nutzung) - M2 - Ende Januar
+# Version 0.5 (Interne Nutzung) - M2 - Ende Januar
 
 * Das LibreCat-System läuft als Entwicklungsumgebung und auf Pub-Dev
  * LDAP
@@ -8,20 +8,20 @@
  * Header
  * Footer
 
-# Version 0.9 (Interne Nutzung) - M3 - Ende Februar
+# Version 0.7 (Interne Nutzung) - M3 - Ende Februar
 
 * Die Publikationslisten der PI's sind integriert und durch SUB-KollegInnen validiert
 * Weitere Göttingen-spezifische Anpassungen am Design 
  * Startseite mit "happy talk"
 
-# Version 1.0 (System für PI's) - M4 - Mitte März
+# Version 0.9 (System für PI's) - M4 - Mitte März
 
 * Die PI's können sich per LDAP in das System einloggen und ihre Publikationen validieren
 
 Die Datengrundlage steht den maßgeblich beteiligten Wissenschaftlerinnen und Wissenschaftlern zur Ergänzung und Freigabe über den Service Göttingen Research Online (GRO) zur Verfügung. Berichtigungen erfolgen personenbezogen und webbasiert. Stichtag zur Validierung ist der 15. März 2017. Mit Freigabe der Nachweise lassen sich Auswahllisten für die Anträge erstellen und als Liste in einem einheitlichen Zitierstil automatisch exportieren.
 
 
-# Version 1.1 (System für Gutachter) - M5 - 3. April
+# Version 1.0 (System für Gutachter) - M5 - 3. April
 Ab dem 3. April 2017 sind die Personenseiten über Göttingen Research Online (GRO) frei im Web einsehbar.
 
 
