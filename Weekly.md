@@ -1,3 +1,39 @@
+# 10. January 2017
+
+## Frontend
+### DONE/IN WORK
+* 
+
+### NEXT
+*  
+
+## Backend
+### DONE/IN WORK
+*   
+
+### NEXT
+*  
+
+## Data
+### DONE/IN WORK
+*  
+
+### NEXT
+*  
+
+## Projectmanagement
+### DONE/IN WORK
+* Planning the workshop
+ * 24.1. 12am - 5 pm and 25.1. 9am
+* Retrospective at 19. December 
+
+### NEXT
+* Next steps - Informationsdaten/Kooperation UB Bielefeld-SUB Goe at 19. December
+* Review at 9. January --> new meeting
+
+***
+***
+
 # 12. Dezember 2016
 
 ## Frontend
