@@ -26,9 +26,9 @@
 * Planning the workshop
  * 24.1. 12am - 5 pm and 25.1. 9am
 * Retrospective at 19. December 
+* Next steps - Informationsdaten/Kooperation UB Bielefeld-SUB Goe at 19. December
 
 ### NEXT
-* Next steps - Informationsdaten/Kooperation UB Bielefeld-SUB Goe at 19. December
 * Review at 9. January --> new meeting
 
 ***
