@@ -9,7 +9,8 @@
 
 ## Backend
 ### DONE/IN WORK
-*   
+* Proposal for a Workflow to keep our Layer thin 
+* GWDG LDAP and LibreCat
 
 ### NEXT
 *  
@@ -27,7 +28,7 @@
 
 
 ### NEXT
-* 
+* Daniel need help for running docker
 
 ***
 ***
