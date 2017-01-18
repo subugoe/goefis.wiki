@@ -15,7 +15,8 @@
 ### NEXT
 * Is this a problem for our system?
 Datenbank-Erpresser: Nach MongoDB ist auch Elastic Search im Visier https://www.heise.de/security/meldung/Datenbank-Erpresser-Nach-MongoDB-ist-auch-Elastic-Search-im-Visier-3597331.html
-** no problems. Arash will answer the email
+ * no problems. Arash will answer the email
+* Update to ElasticSearch 2.x
 
 ## Data
 ### DONE/IN WORK
