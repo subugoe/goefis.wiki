@@ -2,21 +2,27 @@
 
 ## Frontend
 ### DONE/IN WORK
-* 
+* replace words
+* hide data publication
 
 ### NEXT
 *  
 
 ## Backend
 ### DONE/IN WORK
+* LDAP
 * Proposal for a Workflow to keep our Layer thin 
+ * goettingenfy.py
+ * robonils.sh
 * GWDG LDAP and LibreCat
+
 
 ### NEXT
 * Is this a problem for our system?
 Datenbank-Erpresser: Nach MongoDB ist auch Elastic Search im Visier https://www.heise.de/security/meldung/Datenbank-Erpresser-Nach-MongoDB-ist-auch-Elastic-Search-im-Visier-3597331.html
- * no problems. Arash will answer the email
+ * no problems. Arash will reply
 * Update to ElasticSearch 2.x
+* documentation of goettingenfy.py and robonils.sh
 
 ## Data
 ### DONE/IN WORK
@@ -28,10 +34,13 @@ Datenbank-Erpresser: Nach MongoDB ist auch Elastic Search im Visier https://www.
 ## Projectmanagement
 ### DONE/IN WORK
 * Planning the workshop
+ * Topics: Policies for coding; documentation of API
 
 
 ### NEXT
 * Daniel need help for running docker
+* Meeting: Docker, Workflow, user data
+* 
 
 ***
 ***
