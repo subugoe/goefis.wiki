@@ -13,7 +13,8 @@
 * GWDG LDAP and LibreCat
 
 ### NEXT
-*  
+* Is this a problem for our system?
+Datenbank-Erpresser: Nach MongoDB ist auch Elastic Search im Visier https://www.heise.de/security/meldung/Datenbank-Erpresser-Nach-MongoDB-ist-auch-Elastic-Search-im-Visier-3597331.html
 
 ## Data
 ### DONE/IN WORK
