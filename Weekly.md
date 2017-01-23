@@ -2,24 +2,32 @@
 
 ## Frontend
 ### DONE/IN WORK
-* 
+* Pull Request to LibreCat
+* Found bugs in GoeFIS
 
 ### NEXT
-*  
+* try patch workflow
+ 
 
 ## Backend
 ### DONE/IN WORK
 * 
 
 ### NEXT
-* 
+* activate Jenkins --> see changes on pub-dev....
+* need of production website 
+
 
 ## Data
 ### DONE/IN WORK
-* reconciler
+* Open Refine Tool for LDAP - reconciler
  * No more multiple empty responses
  * The name for a person can be configured, just refer to an LDAP attribute. The example configuration was updated.
  * There is a example how to use devide_by_matches, using this feature entries with many matches will be scored lower.
+ * test with project team 
+ * PIs will come later if we have all names
+* have a look at data from PIs
+
 
 ### NEXT
 *  
