@@ -7,7 +7,8 @@
 
 ### NEXT
 * try patch workflow
- 
+* difference from LibreCat Demo and local system?!
+* for development we will use the LibreCat dev branch
 
 ## Backend
 ### DONE/IN WORK
@@ -15,7 +16,8 @@
 
 ### NEXT
 * activate Jenkins --> see changes on pub-dev....
-* need of production website 
+* need of production website --> staging
+* export and import from system to system (--> BIS?!)
 
 
 ## Data
@@ -30,7 +32,7 @@
 
 
 ### NEXT
-*  
+* structure of University (FACTScience; ask Hondong) 
 
 ## Projectmanagement
 ### DONE/IN WORK
