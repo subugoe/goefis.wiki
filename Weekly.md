@@ -1,3 +1,38 @@
+# 23. January 2017
+
+## Frontend
+### DONE/IN WORK
+* 
+
+### NEXT
+*  
+
+## Backend
+### DONE/IN WORK
+* 
+
+### NEXT
+* 
+
+## Data
+### DONE/IN WORK
+* reconciler
+
+### NEXT
+*  
+
+## Projectmanagement
+### DONE/IN WORK
+* Planning the workshop
+
+
+### NEXT
+* 
+
+***
+***
+
+
 # 18. January 2017
 
 ## Frontend
