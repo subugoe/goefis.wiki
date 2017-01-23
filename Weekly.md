@@ -17,6 +17,9 @@
 ## Data
 ### DONE/IN WORK
 * reconciler
+ * No more multiple empty responses
+ * The name for a person can be configured, just refer to an LDAP attribute. The example configuration was updated.
+ * There is a example how to use devide_by_matches, using this feature entries with many matches will be scored lower.
 
 ### NEXT
 *  
