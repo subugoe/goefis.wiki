@@ -8,7 +8,7 @@
  * Header
  * Footer
 
-# Version 0.7 (Interne Nutzung) - Ende Februar
+# Version 0.7 (System für Redakteure) - Ende Februar
 
 * Die Publikationslisten der PI's sind integriert und durch SUB-KollegInnen validiert
 * Weitere Göttingen-spezifische Anpassungen am Design 
