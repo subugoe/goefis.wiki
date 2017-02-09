@@ -4,3 +4,4 @@ Collection of issues for possible external support:
 * Embed function [#62](https://github.com/subugoe/goefis/issues/62)
 * Choosing an alternative citation style on page "Marked Publications" jumps to start page [#58](https://github.com/subugoe/goefis/issues/58)
 * show WoS citation [#40](https://github.com/subugoe/goefis/issues/40)
+* List of departments limited to 20 items [Librecat #157](https://github.com/LibreCat/LibreCat/issues/157)
