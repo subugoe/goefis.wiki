@@ -10,7 +10,10 @@
 
 * **GRO-Bug:** Exception after Login [#99-GRO](https://github.com/subugoe/goefis/issues/99) and [#176-LibreCat](https://github.com/LibreCat/LibreCat/issues/176)
 
+
 * **Bug:** Embed function [#62](https://github.com/subugoe/goefis/issues/62) [#115-LibreCat](https://github.com/LibreCat/LibreCat/issues/115)
+
+* Harmonize author list view [#184-Librecat](https://github.com/LibreCat/LibreCat/issues/184)
 
 * **Departments:** Expand department structure by URL [#75-GRO](https://github.com/subugoe/goefis/issues/75) 
 * **Departments:** List of departments limited to 20 items [#157-Librecat](https://github.com/LibreCat/LibreCat/issues/157)
