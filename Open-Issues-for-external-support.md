@@ -1,25 +1,25 @@
 # Collection of issues for possible external support (sorted by priority):
 
-* **Citation:** Broken citation tabs in publication detail view [#186](https://github.com/LibreCat/LibreCat/issues/186)
-* **Citation:** Citation style button in facet don't change the view [#187](https://github.com/LibreCat/LibreCat/issues/187)
-* **Citation:** Bielefeld default citation style to LibreCat [#183](https://github.com/LibreCat/LibreCat/issues/183)
+* **Citation:** Broken citation tabs in publication detail view [#186-LibreCat](https://github.com/LibreCat/LibreCat/issues/186)
+* **Citation:** Citation style button in facet don't change the view [#187-LibreCat](https://github.com/LibreCat/LibreCat/issues/187)
+* **Citation:** Bielefeld default citation style to LibreCat [#183-LibreCat](https://github.com/LibreCat/LibreCat/issues/183)
 
 * **Data:** Workflow
 
-* **LibreCat-Bug:** Delete a citation style filter on page "Marked Publications" jumps to start page [#159](https://github.com/LibreCat/LibreCat/issues/159)
+* **LibreCat-Bug:** Delete a citation style filter on page "Marked Publications" jumps to start page [#159-LibreCat](https://github.com/LibreCat/LibreCat/issues/159)
 
 * **GRO-Bug:** Exception after Login #[176](https://github.com/LibreCat/LibreCat/issues/176)
 
 * **Bug:** Embed function [#62](https://github.com/subugoe/goefis/issues/62) [#115-LibreCat](https://github.com/LibreCat/LibreCat/issues/115)
 
-* **Departments:** Expand department structure by URL [#75](https://github.com/subugoe/goefis/issues/75) 
-* **Departments:** List of departments limited to 20 items [Librecat #157](https://github.com/LibreCat/LibreCat/issues/157)
+* **Departments:** Expand department structure by URL [#75-GRO](https://github.com/subugoe/goefis/issues/75) 
+* **Departments:** List of departments limited to 20 items [#157-Librecat](https://github.com/LibreCat/LibreCat/issues/157)
 
 ## Nice-to-have
-* show WoS citation [#40](https://github.com/subugoe/goefis/issues/40)
-* Any solution to get the number of authors? [#94](https://github.com/subugoe/goefis/issues/94)
-* Harmonize list views [#184](https://github.com/LibreCat/LibreCat/issues/184)
-* Pin top publications on personal page [#161](https://github.com/LibreCat/LibreCat/issues/161)
+* show WoS citation [#40-GRO](https://github.com/subugoe/goefis/issues/40)
+* Any solution to get the number of authors? [#94-GRO](https://github.com/subugoe/goefis/issues/94)
+* Harmonize list views [#184-Librecat](https://github.com/LibreCat/LibreCat/issues/184)
+* Pin top publications on personal page [#161-Librecat](https://github.com/LibreCat/LibreCat/issues/161)
 
 ## Open questions
 * Why SCSS is missing in the current version?
