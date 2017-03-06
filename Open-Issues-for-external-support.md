@@ -4,6 +4,8 @@
 * **Citation:** Citation style button in facet don't change the view [#187](https://github.com/LibreCat/LibreCat/issues/187)
 * **Citation:** Bielefeld default citation style to LibreCat [#183](https://github.com/LibreCat/LibreCat/issues/183)
 
+* **Data:** Workflow
+
 * **LibreCat-Bug:** Delete a citation style filter on page "Marked Publications" jumps to start page [#159](https://github.com/LibreCat/LibreCat/issues/159)
 
 * **GRO-Bug:** Exception after Login #[176](https://github.com/LibreCat/LibreCat/issues/176)
