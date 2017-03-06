@@ -21,5 +21,7 @@
 * Harmonize list views [#184](https://github.com/LibreCat/LibreCat/issues/184)
 * Pin top publications on personal page [#161](https://github.com/LibreCat/LibreCat/issues/161)
 
+## Open questions
+* Why SCSS is missing in the current version?
 
 
