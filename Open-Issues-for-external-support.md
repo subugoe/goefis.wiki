@@ -4,8 +4,7 @@
 * **Citation:** Citation style button in facet don't change the view [#187-LibreCat](https://github.com/LibreCat/LibreCat/issues/187)
 * **Data:** Workflow
 * **Bug:** Embed function [#62](https://github.com/subugoe/goefis/issues/62) [#115-LibreCat](https://github.com/LibreCat/LibreCat/issues/115)
-* **Departments:** Expand department structure by URL [#75-GRO](https://github.com/subugoe/goefis/issues/75) 
-* **Departments:** List of departments limited to 20 items [#157-Librecat](https://github.com/LibreCat/LibreCat/issues/157)
+
 
 ## DONE
 * **Citation:** Broken citation tabs in publication detail view [#186-LibreCat](https://github.com/LibreCat/LibreCat/issues/186)
@@ -19,6 +18,8 @@
 * show WoS citation [#40-GRO](https://github.com/subugoe/goefis/issues/40)
 * Any solution to get the number of authors? [#94-GRO](https://github.com/subugoe/goefis/issues/94)
 * Pin top publications on personal page [#161-Librecat](https://github.com/LibreCat/LibreCat/issues/161)
+* **Departments:** Expand department structure by URL [#75-GRO](https://github.com/subugoe/goefis/issues/75) 
+* **Departments:** List of departments limited to 20 items [#157-Librecat](https://github.com/LibreCat/LibreCat/issues/157)
 
 ## Open questions
 * Why SCSS is missing in the current version?
