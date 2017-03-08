@@ -1,14 +1,14 @@
 # Collection of issues for possible external support (sorted by priority):
 
-* **Citation:** Broken citation tabs in publication detail view [#186-LibreCat](https://github.com/LibreCat/LibreCat/issues/186)
+* DONE **Citation:** Broken citation tabs in publication detail view [#186-LibreCat](https://github.com/LibreCat/LibreCat/issues/186)
 * **Citation:** Citation style button in facet don't change the view [#187-LibreCat](https://github.com/LibreCat/LibreCat/issues/187)
-* **Citation:** Bielefeld default citation style to LibreCat [#183-LibreCat](https://github.com/LibreCat/LibreCat/issues/183)
+* DONE **Citation:** Bielefeld default citation style to LibreCat [#183-LibreCat](https://github.com/LibreCat/LibreCat/issues/183)
 
 * **Data:** Workflow
 
 * **LibreCat-Bug:** Delete a citation style filter on page "Marked Publications" jumps to start page [#159-LibreCat](https://github.com/LibreCat/LibreCat/issues/159)
 
-* **GRO-Bug:** Exception after Login [#99-GRO](https://github.com/subugoe/goefis/issues/99) and [#176-LibreCat](https://github.com/LibreCat/LibreCat/issues/176)
+* DONE **GRO-Bug:** Exception after Login [#99-GRO](https://github.com/subugoe/goefis/issues/99) and [#176-LibreCat](https://github.com/LibreCat/LibreCat/issues/176)
 
 
 * **Bug:** Embed function [#62](https://github.com/subugoe/goefis/issues/62) [#115-LibreCat](https://github.com/LibreCat/LibreCat/issues/115)
