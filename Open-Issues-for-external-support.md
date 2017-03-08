@@ -2,19 +2,9 @@
 
 
 * **Citation:** Citation style button in facet don't change the view [#187-LibreCat](https://github.com/LibreCat/LibreCat/issues/187)
-
-
 * **Data:** Workflow
-
-* **LibreCat-Bug:** Delete a citation style filter on page "Marked Publications" jumps to start page [#159-LibreCat](https://github.com/LibreCat/LibreCat/issues/159)
-
-
-
-
 * **Bug:** Embed function [#62](https://github.com/subugoe/goefis/issues/62) [#115-LibreCat](https://github.com/LibreCat/LibreCat/issues/115)
-
 * Harmonize author list view [#184-Librecat](https://github.com/LibreCat/LibreCat/issues/184)
-
 * **Departments:** Expand department structure by URL [#75-GRO](https://github.com/subugoe/goefis/issues/75) 
 * **Departments:** List of departments limited to 20 items [#157-Librecat](https://github.com/LibreCat/LibreCat/issues/157)
 
@@ -22,6 +12,7 @@
 * **Citation:** Broken citation tabs in publication detail view [#186-LibreCat](https://github.com/LibreCat/LibreCat/issues/186)
 * **Citation:** Bielefeld default citation style to LibreCat [#183-LibreCat](https://github.com/LibreCat/LibreCat/issues/183)
 * **GRO-Bug:** Exception after Login [#99-GRO](https://github.com/subugoe/goefis/issues/99) and [#176-LibreCat](https://github.com/LibreCat/LibreCat/issues/176)
+* **LibreCat-Bug:** Delete a citation style filter on page "Marked Publications" jumps to start page [#159-LibreCat](https://github.com/LibreCat/LibreCat/issues/159)
 
 ## Nice-to-have
 * show WoS citation [#40-GRO](https://github.com/subugoe/goefis/issues/40)
