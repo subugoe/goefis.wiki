@@ -4,7 +4,7 @@
 * **Citation:** Citation style button in facet don't change the view [#187-LibreCat](https://github.com/LibreCat/LibreCat/issues/187)
 * **Data:** Workflow
 * **Bug:** Embed function [#62](https://github.com/subugoe/goefis/issues/62) [#115-LibreCat](https://github.com/LibreCat/LibreCat/issues/115)
-* **Bug:** After add a publication an error occurs (e.g. PMID-28163092), but the publication is in the system:
+* **Bug:** After add a publication an error occurs (e.g. PMID-28163092), but the publication is in the system - only localhost, not demo server:
 
 > {
 >    "error" : 
