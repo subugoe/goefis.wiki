@@ -3,7 +3,7 @@
 
 * **Citation:** Citation style button in facet don't change the view [#187-LibreCat](https://github.com/LibreCat/LibreCat/issues/187)
 * **Data:** Workflow
-* **Bug:** Embed function [#62](https://github.com/subugoe/goefis/issues/62) [#115-LibreCat](https://github.com/LibreCat/LibreCat/issues/115)
+
 
 * Error message after save changes in user accounts [#110-GRO](https://github.com/subugoe/goefis/issues/110)
 
@@ -24,6 +24,7 @@
 * Harmonize list views [#184-Librecat](https://github.com/LibreCat/LibreCat/issues/184)
 * Harmonize author list view [#184-Librecat](https://github.com/LibreCat/LibreCat/issues/184)
 * External ID
+* **Bug:** Embed function [#62](https://github.com/subugoe/goefis/issues/62) [#115-LibreCat](https://github.com/LibreCat/LibreCat/issues/115)
 
 ## Nice-to-have
 * show WoS citation [#40-GRO](https://github.com/subugoe/goefis/issues/40)
