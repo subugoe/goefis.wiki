@@ -1,6 +1,5 @@
 # Collection of issues for possible external support (sorted by priority):
 
-* **Citation:** Citation style button in facet don't change the view [#187-LibreCat](https://github.com/LibreCat/LibreCat/issues/187)
 
 * **Data:** Workflow
 
@@ -27,6 +26,8 @@
 * Harmonize author list view [#184-Librecat](https://github.com/LibreCat/LibreCat/issues/184)
 * External ID
 * **Bug:** Embed function [#62](https://github.com/subugoe/goefis/issues/62) [#115-LibreCat](https://github.com/LibreCat/LibreCat/issues/115)
+* **Citation:** Citation style button in facet don't change the view [#187-LibreCat](https://github.com/LibreCat/LibreCat/issues/187)
+
 
 ## Nice-to-have
 * show WoS citation [#40-GRO](https://github.com/subugoe/goefis/issues/40)
