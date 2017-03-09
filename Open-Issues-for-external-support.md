@@ -2,11 +2,12 @@
 
 * **Citation:** Citation style button in facet don't change the view [#187-LibreCat](https://github.com/LibreCat/LibreCat/issues/187)
 
-* Error message after save changes in user accounts [#110-GRO](https://github.com/subugoe/goefis/issues/110)
-
-* **Bug:** After add a publication an error occurs (e.g. PMID-28163092), but the publication is in the system - only localhost, not demo server:
-
 * **Data:** Workflow
+
+
+## Göttingen stuff
+* **Bug:** After add a publication an error occurs (e.g. PMID-28163092), but the publication is in the system - only localhost, not demo server:
+* Error message after save changes in user accounts [#110-GRO](https://github.com/subugoe/goefis/issues/110)
 
 > {
 >    "error" : 
