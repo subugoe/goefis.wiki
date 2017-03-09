@@ -4,6 +4,8 @@
 
 * **Data:** Workflow
 
+* display of the version file works
+
 
 ## Göttingen stuff
 * **Bug:** After add a publication an error occurs (e.g. PMID-28163092), but the publication is in the system - only localhost, not demo server:
